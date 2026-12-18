@@ -1,3 +1,5 @@
+**支持开源 / Support my work:** [爱发电（国内）](https://ifdian.net/a/zhfeng) · [Patreon (International)](https://patreon.com/zhfeng)
+
 [English](#english) · [中文](#中文)
 
 ## English
